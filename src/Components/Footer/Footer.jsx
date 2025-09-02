@@ -4,6 +4,8 @@ import visa from '../../Images/visa.webp'
 import youtube from '../../Images/youtube.svg'
 import insta from '../../Images/insta.svg'
 import facebook from '../../Images/facebook.svg'
+import { NavLink } from 'react-router-dom';
+
 
 export default function Footer() {
   return (
@@ -16,8 +18,10 @@ export default function Footer() {
     <div className="footercolumn">
       <h4>ABOUT</h4>
       <ul>
-        <li>Contact Us</li>
-        <li>About Us</li>
+         <NavLink to="/contactus" style={{ color: "white", textDecoration: "none", fontSize: "large", marginRight: "20px", position: "relative", left: "10px" }}>Contact Us</NavLink><br></br>
+        
+        <NavLink to="/aboutus" style={{ color: "white", textDecoration: "none", fontSize: "large", marginRight: "20px", position: "relative", left: "10px" }}>About Us</NavLink>
+        
         <li>Careers</li>
         <li>Flipkart Stories</li>
         <li>Press</li>
