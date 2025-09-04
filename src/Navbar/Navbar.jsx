@@ -30,10 +30,10 @@ export default function Navbar() {
           className="icons"
           style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}
         >
-          <NavLink to="/" style={{ color: "black", textDecoration: "none", fontSize: "large", marginRight: "20px", position: "relative", right: "100px" }}>Home</NavLink>
-          <NavLink to="/productlist" style={{ color: "black", textDecoration: "none", fontSize: "large", marginRight: "20px", position: "relative", right: "80px" }}>Productlist</NavLink>
-          <NavLink to="/aboutus" style={{ color: "black", textDecoration: "none", fontSize: "large", marginRight: "20px", position: "relative", right: "70px" }}>Aboutus</NavLink>
-          <NavLink to="/contactus" style={{ color: "black", textDecoration: "none", fontSize: "large", marginRight: "20px", position: "relative", right: "60px" }}>Contactus</NavLink>
+          <NavLink to="/" style={{ color: "black", textDecoration: "none", fontSize: "large", marginRight: "20px", position: "relative", right: "80px" }}>Home</NavLink>
+          <NavLink to="/productlist" style={{ color: "black", textDecoration: "none", fontSize: "large", marginRight: "20px", position: "relative", right: "60px" }}>Productlist</NavLink>
+          <NavLink to="/aboutus" style={{ color: "black", textDecoration: "none", fontSize: "large", marginRight: "20px", position: "relative", right: "40px" }}>Aboutus</NavLink>
+          <NavLink to="/contactus" style={{ color: "black", textDecoration: "none", fontSize: "large", marginRight: "20px", position: "relative", right: "20px" }}>Contactus</NavLink>
 
           <input
           type="text"
@@ -60,3 +60,4 @@ export default function Navbar() {
     </div>  
   )
 }
+

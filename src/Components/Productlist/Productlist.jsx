@@ -215,10 +215,10 @@ export default function ProductList() {
       image: "https://fakestoreapi.com/img/61pHAEJ4NML._AC_UX679_t.png",
       rating: { rate: 3.6, count: 145 },
     },
-  ];
+ ];
   return (
     <div className="container my-5">
-      <h2 className="text-center mb-4">Product List</h2>
+      <h2  style={{ marginTop: "180px" }} className="text-center mb-4">Product List</h2>
       <div className="row">
         {Product.map((p) => (
           <div key={p.id} className="col-lg-3 col-md-4 col-sm-6 mb-4">

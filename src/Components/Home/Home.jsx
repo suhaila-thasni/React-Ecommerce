@@ -13,9 +13,9 @@ import OFFER3 from '../../Images/OFFER3jpg.jpg'
 
 export default function Home() {
   return (
-    <div style={{ marginTop: "80px", backgroundColor: "white" }}>
+    <div style={{ marginTop: "100px", backgroundColor: "white" }}>
 
-      <div id="carouselExampleAutoplaying" className="carousel slide" data-bs-ride="carousel">
+      <div  style={{ marginTop: "150px" }} id="carouselExampleAutoplaying" className="carousel slide" data-bs-ride="carousel">
         <div className="carousel-inner">
           <div className="carousel-item active">
             <img src={b1} className="d-block w-100" alt="banner1" />

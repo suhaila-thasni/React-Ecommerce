@@ -8,7 +8,7 @@ export default function Aboutus() {
     <div style={{ marginTop:"80px",backgroundColor:"white", height:"680px" }}>
 
     <div style={{ padding: "20px" }}>
-      <h2>About Us</h2>
+      <h2 style={{ marginTop: "150px"}}>About Us</h2>
       <p>
         Flipkart was started in 2007 with the vision of making online shopping
         easy and accessible for everyone in India.

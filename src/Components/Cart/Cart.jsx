@@ -7,7 +7,7 @@ export default function Cart() {
 
   return (
     <div style={{ marginTop: "80px", backgroundColor: "white"}} className="container p-4">
-      <h2>Your Cart</h2>
+      <h2 style={{ marginTop: "150px"}}>Your Cart</h2>
       {cart.length === 0 ? (
         <h4>Cart is empty</h4>
       ) : (

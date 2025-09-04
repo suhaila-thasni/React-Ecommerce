@@ -11,7 +11,7 @@ export default function Contactus() {
    
     <div className="container mt-5">
       <div className="card shadow p-4">
-        <h2 className="mb-4">Contact Us</h2>
+        <h2 style={{ marginTop: "150px"}}className="mb-4">Contact Us</h2>
         <p>
           We’re here to help! If you have any questions, feel free to reach out to us.
         </p>
