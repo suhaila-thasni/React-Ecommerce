@@ -1,6 +1,6 @@
 import React from 'react'
 import './Footer.css'
-import visa from '../../Images/visa.webp'
+import visa from '../../Images/visa.webp';
 import youtube from '../../Images/youtube.svg'
 import insta from '../../Images/insta.svg'
 import facebook from '../../Images/facebook.svg'

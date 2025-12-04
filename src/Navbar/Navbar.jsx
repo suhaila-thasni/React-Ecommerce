@@ -22,7 +22,7 @@ export default function Navbar() {
     
       <header className="header">
         <div className="logo">
-          <img src={flipslogo} alt="logo" width="200px" height="85px" style={{ position: "relative", right: "70px" }} />
+          <img src={flipslogo}  alt="logo" width="200px" height="85px" style={{ position: "relative", right: "70px" }} />
         </div>
         
 
